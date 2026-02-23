@@ -1,0 +1,38 @@
+# STM32CubeIDE / Eclipse metadata
+.settings/
+.cproject
+.project
+
+# Build output folders
+Debug/
+Release/
+
+# CubeIDE generated helper files
+*.launch
+
+# Dependency and object files
+*.d
+*.o
+*.su
+*.cyclo
+*.list
+*.map
+*.elf
+*.bin
+*.hex
+
+# Generated make artifacts (inside build folders)
+objects.mk
+sources.mk
+subdir.mk
+makefile
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# OS-specific
+.DS_Store
+Thumbs.db
